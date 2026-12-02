@@ -4,22 +4,22 @@
 class JunoCua < Formula
   desc "Headless computer use agent — screenshot, click, type, scroll from the CLI"
   homepage "https://github.com/lacymorrow/juno"
-  version "0.8.320"
+  version "0.8.322"
 
   depends_on :macos
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lacymorrow/juno/releases/download/cua-v0.8.320/juno-cua-darwin-arm64.tar.gz"
-      sha256 "131c78b8880788968ad8c05201a7f8388faaf2a9936c65ce0067eef47b5a53dd"
+      url "https://github.com/lacymorrow/juno/releases/download/cua-v0.8.322/juno-cua-darwin-arm64.tar.gz"
+      sha256 "20644122d803313496ffb74605caec1c19961281053ab4928bb4c62091bf6702"
 
       def install
         bin.install "juno-cua"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lacymorrow/juno/releases/download/cua-v0.8.320/juno-cua-darwin-x64.tar.gz"
-      sha256 "433b6b139e343e779651782cab60ae12d77267936ae56d840787246d6909edb8"
+      url "https://github.com/lacymorrow/juno/releases/download/cua-v0.8.322/juno-cua-darwin-x64.tar.gz"
+      sha256 "e226eebc08c0d4baff34589443c6f5a117ebd656d8ed35376a6a929b4f751f06"
 
       def install
         bin.install "juno-cua"
